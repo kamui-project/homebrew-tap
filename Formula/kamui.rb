@@ -5,21 +5,21 @@
 class Kamui < Formula
   desc "Command-line interface for Kamui Platform"
   homepage "https://kamui-platform.com"
-  version "0.1.23"
+  version "0.1.24"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kamui-project/cli/releases/download/v0.1.23/kamui_0.1.23_darwin_amd64.tar.gz"
-      sha256 "f6e8bbda6a40447d7064acc6a65d0533a1d35bc6a95c693d08d3f01a0f1d2442"
+      url "https://github.com/kamui-project/cli/releases/download/v0.1.24/kamui_0.1.24_darwin_amd64.tar.gz"
+      sha256 "667765101d894587a9f1a226a05fa91c103c7f4a21ea3e66c70d2cb608dbc7ff"
 
       define_method(:install) do
         bin.install "kamui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kamui-project/cli/releases/download/v0.1.23/kamui_0.1.23_darwin_arm64.tar.gz"
-      sha256 "a19db7110e9552734495eb22337ba1938c800a3035e58d732491d1ee4afe869b"
+      url "https://github.com/kamui-project/cli/releases/download/v0.1.24/kamui_0.1.24_darwin_arm64.tar.gz"
+      sha256 "e4733b9ceb4c250ab90267ccf2aefebf7e83388d67f1309cbd5e9cc62af663db"
 
       define_method(:install) do
         bin.install "kamui"
@@ -29,15 +29,15 @@ class Kamui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kamui-project/cli/releases/download/v0.1.23/kamui_0.1.23_linux_amd64.tar.gz"
-      sha256 "bbdb878962c4d2dc8e10e2fc377198e7a4934836a58f6fd69c883d87b1828fa9"
+      url "https://github.com/kamui-project/cli/releases/download/v0.1.24/kamui_0.1.24_linux_amd64.tar.gz"
+      sha256 "353ab8ba89f9f9aff3eacd1c6feeca2dbcd66144aa1c14bb53d3372f28785c35"
       define_method(:install) do
         bin.install "kamui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kamui-project/cli/releases/download/v0.1.23/kamui_0.1.23_linux_arm64.tar.gz"
-      sha256 "a69cb0d253e58e61b00904132af2cd765a633bf13a8a99a7060ffcbcbb365150"
+      url "https://github.com/kamui-project/cli/releases/download/v0.1.24/kamui_0.1.24_linux_arm64.tar.gz"
+      sha256 "a72cfb441a366938e05928699e93e578503347862cda8733b6e209c6a2f52a2a"
       define_method(:install) do
         bin.install "kamui"
       end
